@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-21",
   "repos": [
     {
       "repo": "f/prompts.chat",
       "name": "prompts.chat（原 Awesome ChatGPT Prompts）",
       "desc": "全球最大社区 Prompt 库，含审稿、综述、统计等学术角色",
-      "stars": 180014,
-      "updated": "2026-12-14",
+      "stars": 180452,
+      "updated": "2026-12-20",
       "license": "其他协议",
       "branch": "main",
       "licenseNote": "提示词 CC0"
@@ -15,7 +15,7 @@
       "repo": "dair-ai/Prompt-Engineering-Guide",
       "name": "Prompt Engineering Guide",
       "desc": "提示工程指南，含论文信息抽取、科学问答等示例",
-      "stars": 80794,
+      "stars": 80948,
       "updated": "2026-03-11",
       "license": "MIT",
       "branch": "main"
@@ -24,7 +24,7 @@
       "repo": "binary-husky/gpt_academic",
       "name": "GPT 学术优化",
       "desc": "学术向 LLM 交互工具，内置润色、互译、查语法等快捷 Prompt",
-      "stars": 71784,
+      "stars": 71792,
       "updated": "2026-01-25",
       "license": "GPL-3.0",
       "branch": "master"
@@ -42,7 +42,7 @@
       "repo": "Leey21/awesome-ai-research-writing",
       "name": "Awesome AI Research Writing",
       "desc": "AI 科研写作 Prompt 库，覆盖翻译润色与图表",
-      "stars": 36750,
+      "stars": 36855,
       "updated": "2026-08-19",
       "license": null,
       "branch": "main"
@@ -51,8 +51,8 @@
       "repo": "kaixindelele/ChatPaper",
       "name": "ChatPaper",
       "desc": "arXiv 论文总结、翻译、润色、审稿与审稿回复全流程工具",
-      "stars": 20061,
-      "updated": "2026-03-02",
+      "stars": 20068,
+      "updated": "2026-12-20",
       "license": "其他协议",
       "branch": "main",
       "licenseNote": "CC BY-NC-ND 4.0"
@@ -61,7 +61,7 @@
       "repo": "langgptai/wonderful-prompts",
       "name": "Wonderful Prompts",
       "desc": "中文 Prompt 精选与结构化 Prompt 写法",
-      "stars": 6397,
+      "stars": 6400,
       "updated": "2026-08-25",
       "license": "MIT",
       "branch": "main"
@@ -70,7 +70,7 @@
       "repo": "ahmetbersoz/chatgpt-prompts-for-academic-writing",
       "name": "ChatGPT Prompts for Academic Writing",
       "desc": "按论文写作环节整理的英文学术 Prompt 清单",
-      "stars": 5109,
+      "stars": 5113,
       "updated": "2024-01-25",
       "license": null,
       "branch": "main"
@@ -79,7 +79,7 @@
       "repo": "zLanqing/codex-claude-academic-skills",
       "name": "Codex/Claude 学术 Skills",
       "desc": "面向文献阅读、论文写作与科学计算的 Agent Skills",
-      "stars": 6700,
+      "stars": 6831,
       "updated": "2026-05-14",
       "license": "MIT",
       "branch": "main"
@@ -88,7 +88,7 @@
       "repo": "Kiteflyingee/academic_prompts",
       "name": "学术常用 Prompts",
       "desc": "中文学术场景常用 Prompt 汇总",
-      "stars": 1028,
+      "stars": 1029,
       "updated": "2026-01-18",
       "license": null,
       "branch": "main"
@@ -97,7 +97,7 @@
       "repo": "Abnerla/AI_paper",
       "name": "AI_paper",
       "desc": "一站式 AI 论文写作辅助工具，含润色、纠错等功能",
-      "stars": 796,
+      "stars": 810,
       "updated": "2026-09-24",
       "license": "Apache-2.0",
       "branch": "main"
@@ -106,7 +106,7 @@
       "repo": "alfonso0512/research-writing-skill",
       "name": "科研论文写作助手",
       "desc": "30 个中英 Prompt 模板覆盖论文写作全流程",
-      "stars": 603,
+      "stars": 611,
       "updated": "2026-07-15",
       "license": "MIT",
       "branch": "main"
@@ -115,7 +115,7 @@
       "repo": "toddmaustin/research-prompts",
       "name": "Research Prompts",
       "desc": "密歇根大学教授整理的科研工作流 Prompt",
-      "stars": 276,
+      "stars": 280,
       "updated": "2026-10-15",
       "license": "Apache-2.0",
       "branch": "main"
@@ -124,7 +124,7 @@
       "repo": "STRYXTN/awesome-ai-research-writing",
       "name": "AI 论文写作 Prompt 模板库",
       "desc": "顶尖研究机构风格的论文写作 Prompt 与 Skills",
-      "stars": 222,
+      "stars": 224,
       "updated": "2026-04-13",
       "license": null,
       "branch": "main"
